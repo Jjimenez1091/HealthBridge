@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>HealthBridge</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="header-inner">
+
+        <a href="index.html" class="logo-wrapper">
+            <img src="img/logo-healthbridge.png" 
+                 alt="HealthBridge"
+                 class="logo-large">
+        </a>
+
+    <nav class="nav">
+        <a href="index.html" data-es="Inicio" data-en="Home">Inicio</a>
+        <a href="#paquetes" data-es="Paquetes" data-en="Packages">Paquetes</a>
+        <a href="cotizacion.html" data-es="Contacto" data-en="Contact">Contacto</a>
+    </nav>
+
+    <!-- BOTÓN IDIOMA  -->
+    <div class="lang-switch">
+        <button onclick="setLanguage('es')">ES</button>
+        <button onclick="setLanguage('en')">EN</button>
+    </div>
+</header>
+
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <h2 data-es="Paquetes médicos profesionales para personas y empresas"
+            data-en="Professional medical packages for individuals and companies">
+            Paquetes médicos profesionales para personas y empresas
+        </h2>
+
+        <p data-es="Atención médica especializada con paquetes diseñados para cuidar tu salud o la de tu equipo."
+           data-en="Specialized medical care with packages designed to protect your health or your team.">
+            Atención médica especializada con paquetes diseñados para cuidar tu salud o la de tu equipo.
+        </p>
+
+        <!-- BUSCADOR -->
+        <div class="hero-search">
+            <input
+                type="text"
+                id="serviceSearch"
+                data-es-placeholder="Busca un servicio médico (ej. cardiología, dentista...)"
+                data-en-placeholder="Search a medical service (e.g. cardiology, dentist...)"
+                placeholder="Busca un servicio médico"
+                autocomplete="off"
+            >
+            <div class="search-results" id="searchResults"></div>
+        </div>
+
+        <div class="hero-actions">
+            <a href="cotizacion.html" class="btn-principal"
+               data-es="Cotizar ahora" data-en="Get a quote">Cotizar ahora</a>
+        </div>
+    </div>
+</section>
+
+<!-- PAQUETES -->
+<section class="paquetes" id="paquetes">
+    <h2 data-es="Nuestros Paquetes" data-en="Our Packages">Nuestros Paquetes</h2>
+
+    <div class="paquetes-grid">
+
+        <!-- QUIRO -->
+        <article class="paquete-card">
+            <img src="img/quiropractico.jpg">
+            <h3 data-es="Paquete Quiropráctico" data-en="Chiropractic Package">Paquete Quiropráctico</h3>
+            <ul>
+                <li data-es="Hospital" data-en="Hospital">Hospital</li>
+                <li data-es="Traslado médico" data-en="Medical transportation">Traslado médico</li>
+                <li data-es="Hospedaje" data-en="Accommodation">Hospedaje</li>
+                <li data-es="Atención especializada" data-en="Specialized care">Atención especializada</li>
+            </ul>
+            <a href="cotizacion.html?servicio=quiropractica" class="btn-card">Cotizar</a>
+        </article>
+
+        <!-- CARDIO -->
+        <article class="paquete-card">
+            <img src="img/cardiologia.jpg">
+            <h3 data-es="Paquete Cardiología" data-en="Cardiology Package">Paquete Cardiología</h3>
+            <ul>
+                <li data-es="Evaluación cardiológica" data-en="Cardiac evaluation">Evaluación cardiológica</li>
+                <li data-es="Estudios clínicos" data-en="Clinical tests">Estudios clínicos</li>
+                <li data-es="Hospitalización" data-en="Hospitalization">Hospitalización</li>
+                <li data-es="Traslado médico" data-en="Medical transportation">Traslado médico</li>
+            </ul>
+            <a href="cotizacion.html?servicio=cardiologia" class="btn-card">Cotizar</a>
+        </article>
+
+        <!-- DENTAL -->
+        <article class="paquete-card">
+            <img src="img/dentista.jpg">
+            <h3 data-es="Paquete Dental" data-en="Dental Package">Paquete Dental</h3>
+            <ul>
+                <li data-es="Consulta odontológica" data-en="Dental consultation">Consulta odontológica</li>
+                <li data-es="Tratamiento dental" data-en="Dental treatment">Tratamiento dental</li>
+                <li data-es="Material especializado" data-en="Specialized materials">Material especializado</li>
+                <li data-es="Acompañamiento médico" data-en="Medical assistance">Acompañamiento médico</li>
+            </ul>
+            <a href="cotizacion.html?servicio=odontologia" class="btn-card">Cotizar</a>
+        </article>
+
+    </div>
+</section>
+
+<!-- FOOTER  -->
+<footer class="footer">
+    <div class="footer-container">
+
+        <!-- COLUMNA 1 -->
+        <div class="footer-col">
+            <h3
+                data-es="HealthBridge"
+                data-en="HealthBridge">
+                HealthBridge
+            </h3>
+
+            <p
+                data-es="Servicios médicos integrales enfocados en calidad, confianza y atención personalizada."
+                data-en="Comprehensive medical services focused on quality, trust, and personalized care.">
+                Servicios médicos integrales enfocados en calidad, confianza y atención personalizada.
+            </p>
+        </div>
+
+        <!-- COLUMNA 2 -->
+        <div class="footer-col">
+            <h4
+                data-es="Servicios"
+                data-en="Services">
+                Servicios
+            </h4>
+
+            <ul>
+                <li
+                    data-es="Consultas médicas"
+                    data-en="Medical consultations">
+                    Consultas médicas
+                </li>
+                <li
+                    data-es="Especialidades médicas"
+                    data-en="Medical specialties">
+                    Especialidades médicas
+                </li>
+                <li
+                    data-es="Check-up médico"
+                    data-en="Medical check-up">
+                    Check-up médico
+                </li>
+                <li
+                    data-es="Laboratorio clínico"
+                    data-en="Clinical laboratory">
+                    Laboratorio clínico
+                </li>
+            </ul>
+        </div>
+
+        <!-- COLUMNA 3 -->
+        <div class="footer-col">
+            <h4
+                data-es="Contacto"
+                data-en="Contact">
+                Contacto
+            </h4>
+
+            <ul class="footer-contact">
+                <li>
+                    📧 <a href="mailto:contacto@healthbridge.com">
+                        contacto@healthbridge.com
+                    </a>
+                </li>
+                <li>
+                    📞 <a href="tel:+526461850624">
+                        +52 646-185-06-24
+                    </a>
+                </li>
+                <li>
+                    💬 <a
+                        href="https://wa.me/526461850624"
+                        target="_blank"
+                        data-es="WhatsApp"
+                        data-en="WhatsApp">
+                        WhatsApp
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- COLUMNA 4 -->
+        <div class="footer-col">
+            <h4
+                data-es="Horario de atención"
+                data-en="Office hours">
+                Horario de atención
+            </h4>
+
+            <p
+                data-es="Lunes a Viernes 8:00 am – 6:00 pm"
+                data-en="Monday to Friday 8:00 am – 6:00 pm">
+                Lunes a Viernes
+                8:00 am – 6:00 pm
+            </p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom"
+        data-es="© 2025 HealthBridge · Todos los derechos reservados"
+        data-en="© 2025 HealthBridge · All rights reserved">
+        © 2025 HealthBridge · Todos los derechos reservados
+    </div>
+</footer>
+
+
+<script>
+let currentLang = localStorage.getItem("lang") || "es";
+function setLanguage(lang) {
+    currentLang = lang;
+    localStorage.setItem("lang", lang);
+
+    document.querySelectorAll("[data-es]").forEach(el => {
+        el.innerText = el.getAttribute(`data-${lang}`);
+    });
+
+    document.querySelectorAll("input[data-es-placeholder]").forEach(i => {
+        i.placeholder = i.getAttribute(`data-${lang}-placeholder`);
+    });
+}
+document.addEventListener("DOMContentLoaded", () => setLanguage(currentLang));
+</script>
+
+
+<script>
+const services = [
+    {es:"Cardiología", en:"Cardiology", v:"cardiologia"},
+    {es:"Neurología", en:"Neurology", v:"neurologia"},
+    {es:"Odontología", en:"Dentistry", v:"odontologia"},
+    {es:"Quiropráctica", en:"Chiropractic", v:"quiropractica"},
+    {es:"Fisioterapia", en:"Physical Therapy", v:"fisioterapia"},
+    {es:"Psicología", en:"Psychology", v:"psicologia"},
+    {es:"Check-up médico", en:"Medical Check-up", v:"checkup"},
+    {es:"Pediatría", en:"Pediatrics", v:"pediatria"},
+    {es:"Radiologia", en:"Radiology", v:"radiologia"}
+];
+
+const input = document.getElementById("serviceSearch");
+const results = document.getElementById("searchResults");
+
+input.addEventListener("input", () => {
+    const v = input.value.toLowerCase();
+    results.innerHTML = "";
+    if (!v) return results.style.display="none";
+
+    services.filter(s =>
+        (currentLang==="en"?s.en:s.es).toLowerCase().includes(v)
+    ).forEach(s=>{
+        const d=document.createElement("div");
+        d.textContent=currentLang==="en"?s.en:s.es;
+        d.onclick=()=>location.href=`cotizacion.html?servicio=${s.v}`;
+        results.appendChild(d);
+    });
+
+    results.style.display="block";
+});
+</script>
+
+</body>
+</html>
